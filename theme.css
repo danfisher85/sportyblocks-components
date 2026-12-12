@@ -1,0 +1,57 @@
+/* SportyBlocks tokens for Tailwind CSS 4. Add them to your main CSS file after @import 'tailwindcss';
+   or install any component with the shadcn CLI, which adds them for you. */
+
+/* Dark mode with a dark class, as in shadcn projects. Leave this out if your project already sets it. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-custom-gray-100: #f9f9f9;
+  --color-custom-gray-150: #f2f2f2;
+  --color-custom-gray-200: #e1e1e1;
+  --color-custom-gray-400: #97a2c6;
+  --color-custom-gray: #7b8294;
+  --color-custom-gray-600: #3a4662;
+  --color-custom-gray-700: #252e44;
+  --color-custom-gray-800: #1f2638;
+  --color-custom-gray-900: #252831;
+  --color-custom-gray-950: #161a25;
+  --color-custom-green-200: #6ffffd;
+  --color-custom-green-300: #28ffdb;
+  --color-custom-green-350: #00e2bc;
+  --color-custom-green: #00d4cf;
+  --color-custom-green-500: #04c3a3;
+  --color-custom-yellow-300: #fff400;
+  --color-custom-yellow: #ffcc00;
+  --color-custom-orange: #ff5411;
+  --color-custom-red: #ff2c4f;
+  --color-custom-blue: #2380ff;
+  --color-team-golden-primary: #ffba00;
+  --color-team-golden-secondary: #ff9000;
+  --color-team-emerald-primary: #00d3af;
+  --color-team-emerald-secondary: #00b394;
+  --color-team-crimson-primary: #ff2b4f;
+  --color-team-crimson-secondary: #c70021;
+  --color-team-blue-400: #0085ff;
+  --color-team-blue-500: #005bc6;
+  --color-team-blue-primary: #285bff;
+  --color-team-blue-secondary: #0330c1;
+  --color-team-purple-300: #ff0cf5;
+  --color-team-purple-400: #e547ff;
+  --color-team-purple-primary: #9147ff;
+  --color-team-purple-secondary: #9147ff;
+  --color-team-green-primary: #95ec0b;
+  --color-team-green-secondary: #67a504;
+  --color-team-aqua-300: #b4f9ff;
+  --color-team-aqua-400: #00f0ff;
+  --color-team-aqua-primary: #00c6ff;
+  --color-team-aqua-secondary: #007ea1;
+  --color-team-silver-primary: #b0b7c1;
+  --color-team-silver-secondary: #5f656f;
+  --text-2xs: 0.6875rem;
+  --text-2xs--line-height: 1.125rem;
+  --text-2xs--letter-spacing: 0.005em;
+  --text-xs-md: 0.8125rem;
+  --text-xs-md--line-height: 1.5rem;
+  --text-xs-md--letter-spacing: -0.0025em;
+  --radius-2-5xl: 1.25rem;
+}
