@@ -28,6 +28,10 @@ With the registry added, AI agents that use the shadcn MCP server (Claude Code, 
 
 Dark mode follows a `dark` class on the page, as in shadcn projects; theme.css sets that up. A few components take the page's text colour, so give the dark page light text (shadcn projects already do).
 
+## For AI coding agents
+
+[AGENTS.md](AGENTS.md) indexes the components with what each one shows, so Claude Code, Cursor, Codex and other agents reuse one instead of writing new markup ([CLAUDE.md](CLAUDE.md) points Claude Code to it). It ends with a short block to paste into your own project's AGENTS.md or CLAUDE.md.
+
 ## Components
 
 ### Scoreboard 1
