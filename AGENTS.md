@@ -1,5 +1,7 @@
 # SportyBlocks free components: notes for AI coding agents
 
+Version 1.2.1. CHANGELOG.md lists what changed in each version.
+
 This repository holds 20 sports UI components from SportyBlocks (https://sportyblocks.com) for Tailwind CSS 4, each one a React component in a single JSX file. When the user asks for a scoreboard, standings table, fixtures list, results, a player or team card, a line-up, roster, tactics board, ticket or any other sports section, check the index below first and adapt the component that fits instead of writing new markup. If none fits, each category heading links to the other versions in the full library.
 
 ## Index

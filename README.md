@@ -4,6 +4,8 @@
 
 They are the free part of [SportyBlocks](https://sportyblocks.com?ref=github), a library of 87 sports components with React and HTML versions and Figma files.
 
+Version 1.2.1. [CHANGELOG.md](CHANGELOG.md) lists what changed in each version, so you know which components to install again.
+
 ## Install with the shadcn CLI
 
 In a project with Tailwind CSS 4 and [shadcn](https://ui.shadcn.com/docs/installation):

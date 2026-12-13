@@ -74,7 +74,7 @@ const data = [
 export default function MatchOverview1() {
   return (
     <div className="mx-auto w-full sm:w-[340px]">
-      <div className="overflow-hidden rounded-3xl border border-custom-gray-200 bg-white px-8 py-7 dark:border-custom-gray-600 dark:bg-custom-gray-800">
+      <div className="overflow-hidden rounded-3xl border border-custom-gray-200 bg-white px-8 py-7 text-custom-gray-900 dark:border-custom-gray-600 dark:bg-custom-gray-800 dark:text-white">
         <div className="-mx-8 -mt-7 px-8 py-7">
           <h3 className="text-base/tight font-bold text-custom-gray-900 dark:text-white">Match Overview V1</h3>
         </div>
@@ -83,7 +83,7 @@ export default function MatchOverview1() {
             {data.map((match) => (
               <div key={match.id}>
                 <div className="p-4">
-                  <div className="group relative aspect-video overflow-hidden">
+                  <div className="group relative aspect-video overflow-hidden rounded-xl">
                     <img
                       src={match.poster}
                       alt="Poster"
