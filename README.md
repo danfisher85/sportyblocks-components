@@ -2,9 +2,9 @@
 
 20 free sports UI components for React and Tailwind CSS 4: scoreboards, player cards, standings, fixtures, results, line-ups, rosters, tickets and more. For football, soccer, basketball, hockey and other team sports. Each one is a single JSX file with sample data written in, light and dark mode, and no packages to add beyond `@heroicons/react` for one of them.
 
-They are the free part of [SportyBlocks](https://sportyblocks.com?ref=github), a library of 87 sports components with React and HTML versions and Figma files.
+They are the free part of [SportyBlocks](https://sportyblocks.com?ref=github), a library of 91 sports components with React and HTML versions and Figma files.
 
-Version 1.2.1. [CHANGELOG.md](CHANGELOG.md) lists what changed in each version, so you know which components to install again.
+Version 1.3.0. [CHANGELOG.md](CHANGELOG.md) lists what changed in each version, so you know which components to install again.
 
 ## Install with the shadcn CLI
 
