@@ -1,6 +1,6 @@
 export default function PlayerCard3() {
   return (
-    <div className="mx-auto w-[380px] px-5">
+    <div className="mx-auto w-full max-w-[380px] px-5">
       <div className="rounded-3xl border border-custom-gray-200 bg-custom-gray-100 dark:border-custom-gray-600 dark:bg-custom-gray-700">
         <div className="relative rounded-3xl bg-white p-4 ring-1 ring-custom-gray-200 dark:bg-custom-gray-800 dark:ring-custom-gray-600">
           <div className="relative">

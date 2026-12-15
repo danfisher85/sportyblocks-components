@@ -4,7 +4,7 @@
 
 They are the free part of [SportyBlocks](https://sportyblocks.com?ref=github), a library of 91 sports components with React and HTML versions and Figma files.
 
-Version 1.3.0. [CHANGELOG.md](CHANGELOG.md) lists what changed in each version, so you know which components to install again.
+Version 1.3.1. [CHANGELOG.md](CHANGELOG.md) lists what changed in each version, so you know which components to install again.
 
 ## Install with the shadcn CLI
 

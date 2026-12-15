@@ -91,7 +91,7 @@ const standings = [
 
 export default function Standings1() {
   return (
-    <div className="mx-auto w-[340px] sm:w-[460px]">
+    <div className="mx-auto w-full max-w-[340px] sm:max-w-[460px]">
       <div className="rounded-3xl border border-custom-gray-200 bg-white px-8 py-7 dark:border-custom-gray-600 dark:bg-custom-gray-800">
         <div className="-mx-8 -mt-7 px-8 py-7">
           <h4 className="text-base/tight font-bold text-custom-gray-900 dark:text-white">SportyBlocks League 2023</h4>

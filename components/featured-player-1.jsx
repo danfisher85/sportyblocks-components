@@ -70,7 +70,7 @@ function percentageToDashArray(value) {
 
 export default function FeaturedPlayer1() {
   return (
-    <div className="mx-auto w-[500px] px-5">
+    <div className="mx-auto w-full max-w-[500px] px-5">
       <div className="@container rounded-3xl border border-custom-gray-200 bg-white dark:border-custom-gray-600 dark:bg-custom-gray-800">
         <div className="px-6 py-6 @sm:px-8 @sm:py-7">
           <h3 className="text-base/tight font-bold text-custom-gray-900 dark:text-white">Featured Player V1</h3>

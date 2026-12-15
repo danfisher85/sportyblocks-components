@@ -1,6 +1,6 @@
 export default function Scoreboard9() {
   return (
-    <div className="mx-auto w-[340px]">
+    <div className="mx-auto w-full max-w-[340px]">
       <div className="rounded-3xl border border-custom-gray-200 bg-custom-gray-100 dark:border-custom-gray-600 dark:bg-custom-gray-700">
         <div className="rounded-3xl bg-white ring-1 ring-custom-gray-200 dark:bg-custom-gray-800 dark:ring-custom-gray-600">
           <div className="flex items-center gap-x-2 text-custom-gray-900 dark:text-white">

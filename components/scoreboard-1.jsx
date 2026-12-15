@@ -1,6 +1,6 @@
 export default function Scoreboard1() {
   return (
-    <div className="mx-auto w-[340px]">
+    <div className="mx-auto w-full max-w-[340px]">
       <div className="rounded-3xl border border-custom-gray-200 bg-custom-gray-100 dark:border-custom-gray-600 dark:bg-custom-gray-700">
         <div className="rounded-3xl bg-white p-8 ring-1 ring-custom-gray-200 dark:bg-custom-gray-800 dark:ring-custom-gray-600">
           <div className="flex flex-col gap-5">
